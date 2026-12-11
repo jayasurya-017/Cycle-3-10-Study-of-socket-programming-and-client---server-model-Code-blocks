@@ -23,7 +23,7 @@ To write a Socket program to transfer data between Client and Server.
 ### 🔸 SERVER
 
 Server Side:
-
+```
 #include <stdio.h>
 #include <winsock2.h>
 
@@ -128,6 +128,11 @@ int main() {
     WSACleanup();
     return 0;
 }
-    
+ ```
+
+## OUTPUT
+<img width="760" height="372" alt="image" src="https://github.com/user-attachments/assets/fdc6cde1-eb4a-4593-9bf6-d198e7048e52" />
+
+  
 ## 🎯 RESULT
 Thus, a socket program was successfully written to transfer data between client and server, and its performance was studied.
